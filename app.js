@@ -53,7 +53,7 @@ const SEC = 'border:1px solid var(--line);border-radius:12px;padding:10px 14px;m
 const SUM = 'cursor:pointer;font-weight:600;font-size:16px';
 const INFO = {
   about: ['About Perses', `<p><b>Perses - Your AI for Help.</b> Chat, learn, write, code, solve math, read documents, understand images, create images, and talk to it in English, Hindi and more.</p>
-    <h3>Who made it?</h3><p>Perses was created by its founder, <b>Anuj Jha</b>, and was established on <b>26 October 2026</b>.</p>
+    <h3>Who made it?</h3><p>Perses was created by its founder, <b>Shaurya Roy</b>, and was established on <b>26 October 2026</b>.</p>
     <h3>What can it do?</h3><ul><li>Answer questions and explain topics step by step</li><li>Write and fix code, run Python and JavaScript, preview web pages</li><li>Solve math with formulas</li><li>Read PDF, Word and Excel files</li><li>Read and describe your photos, create and restyle images</li><li>Search the web with sources</li><li>Voice input, voice chat, Hindi and other Indian languages</li><li>Modes, projects, pinned chats, share links and automatic memory</li></ul>
     <h3>What does it cost?</h3><p>Free (100 messages and 3 images a day), Pro ($5.99/month) and Elite ($10.99/month). Yearly plans save 10%. New accounts can try Pro free for 3 days.</p>
     <p><small>Contact: \${EMAIL}</small></p>`],
