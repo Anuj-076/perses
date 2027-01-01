@@ -2,7 +2,7 @@
 <html lang="en" data-theme="dark">
 <head>
 <meta charset="UTF-8">
-<script>try{if(!location.search&&!location.hash&&!localStorage.getItem('perses_seen')&&!localStorage.getItem('perses_theme')){location.replace('landing.html')}}catch(e){}</script>
+<script>try{if(location.pathname==='/'&&!location.search&&!location.hash&&document.referrer.indexOf(location.origin+'/')!==0){location.replace('landing.html')}}catch(e){}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Perses</title>
 <link rel="icon" href="https://i.ibb.co/0V6cpgY3/AI-logo-no-bg.png">
